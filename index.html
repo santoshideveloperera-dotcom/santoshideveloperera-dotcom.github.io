@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>48W Fast Car Charger | heraura.in</title>
+<meta property="og:title" content="48W Fast Car Charger – ₹399, Cash on Delivery | heraura.in">
+<meta property="og:image" content="img/charger-1.jpg">
+<base target="_top">
+<meta charset="utf-8">
+<style>
+  :root { --ink:#111827; --muted:#6b7280; --line:#e5e7eb; --bg:#faf7f2; --card:#fff; --accent:#b45309; --ok:#15803d; --err:#b91c1c; --sale:#dc2626; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",sans-serif; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:480px; margin:0 auto; padding:16px 16px 40px; }
+  .brand { text-align:center; font-weight:700; letter-spacing:.08em; color:var(--accent); font-size:15px; margin:4px 0 12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px; margin-bottom:14px; }
+  .card.flush { padding:0; overflow:hidden; }
+
+  .gallery { position:relative; background:#f3f4f6; aspect-ratio:1/1; }
+  .slides { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; height:100%; scrollbar-width:none; }
+  .slides::-webkit-scrollbar { display:none; }
+  .slides img { flex:0 0 100%; width:100%; height:100%; object-fit:contain; scroll-snap-align:center; background:#fff; }
+  .dots { position:absolute; bottom:10px; left:0; right:0; display:flex; justify-content:center; gap:6px; }
+  .dots i { width:7px; height:7px; border-radius:50%; background:rgba(0,0,0,.25); }
+  .dots i.on { background:var(--ink); }
+  .badge { position:absolute; top:12px; left:12px; background:var(--sale); color:#fff; font-weight:800; font-size:13px; padding:5px 10px; border-radius:999px; }
+
+  .pinfo { padding:14px 16px 16px; }
+  .pinfo h1 { font-size:19px; margin:0 0 4px; line-height:1.25; }
+  .pinfo p { margin:0; color:var(--muted); font-size:13px; }
+  .prices { display:flex; align-items:baseline; gap:8px; margin-top:10px; flex-wrap:wrap; }
+  .prices .now { font-size:26px; font-weight:800; }
+  .prices .mrp { color:var(--muted); text-decoration:line-through; font-size:15px; }
+  .prices .off { color:var(--ok); font-weight:700; font-size:15px; }
+  .timer { margin-top:12px; display:flex; align-items:center; justify-content:space-between; gap:10px; background:#fef2f2; border:1px solid #fecaca; color:var(--sale); border-radius:12px; padding:10px 12px; font-size:13px; font-weight:600; }
+  .timer .clock { display:flex; gap:4px; font-variant-numeric:tabular-nums; }
+  .timer .clock span { background:var(--sale); color:#fff; border-radius:6px; padding:4px 6px; font-weight:800; font-size:14px; min-width:30px; text-align:center; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+  .chips span { font-size:12px; border:1px solid var(--line); border-radius:999px; padding:4px 10px; color:#374151; }
+
+  h3 { margin:0 0 4px; font-size:15px; }
+  label { display:block; font-size:13px; font-weight:600; margin:14px 0 6px; }
+  label small { font-weight:400; color:var(--muted); }
+  input, select { width:100%; font:inherit; font-size:16px; padding:12px; border:1px solid var(--line); border-radius:10px; background:#fff; color:var(--ink); appearance:none; }
+  select { background-image:linear-gradient(45deg,transparent 50%,#6b7280 50%),linear-gradient(135deg,#6b7280 50%,transparent 50%); background-position:calc(100% - 18px) 52%,calc(100% - 13px) 52%; background-size:5px 5px; background-repeat:no-repeat; padding-right:32px; }
+  input:focus, select:focus { outline:2px solid var(--accent); border-color:transparent; }
+  .field.bad input, .field.bad select { border-color:var(--err); background:#fff7f7; }
+  .field.good input { border-color:#86efac; }
+  .hint { font-size:12px; margin-top:5px; min-height:0; color:var(--muted); }
+  .field.bad .hint { color:var(--err); }
+  .field.good .hint { color:var(--ok); }
+  .phone { display:flex; }
+  .phone b { display:flex; align-items:center; padding:0 12px; border:1px solid var(--line); border-right:0; border-radius:10px 0 0 10px; background:#f9fafb; font-weight:600; color:#374151; }
+  .phone input { border-radius:0 10px 10px 0; }
+  .row { display:flex; gap:10px; }
+  .row > .field { flex:1; min-width:0; }
+
+  .pay { display:flex; gap:10px; }
+  .pay label { flex:1; margin:0; border:1px solid var(--line); border-radius:12px; padding:12px; cursor:pointer; font-weight:600; }
+  .pay input { display:none; }
+  .pay label:has(input:checked) { border-color:var(--accent); background:#fff7ed; }
+  .pay span { display:block; font-weight:400; color:var(--muted); font-size:12px; margin-top:2px; }
+  .qty { display:flex; align-items:center; gap:10px; }
+  .qty button { width:42px; height:42px; border-radius:10px; border:1px solid var(--line); background:#fff; font-size:20px; cursor:pointer; color:var(--ink); }
+  .qty output { min-width:28px; text-align:center; font-size:18px; font-weight:700; }
+  .total { margin-top:16px; padding:14px; border-radius:12px; background:#fffbf5; border:1px solid var(--line); }
+  .total div { display:flex; justify-content:space-between; font-size:14px; color:var(--muted); margin:3px 0; }
+  .total div.big { color:var(--ink); font-size:16px; font-weight:700; margin-top:8px; }
+  .total div.big b { font-size:22px; }
+  .total .save { color:var(--ok); }
+  button.submit { width:100%; margin-top:16px; padding:15px; font:inherit; font-size:17px; font-weight:700; border:0; border-radius:12px; background:var(--accent); color:#fff; cursor:pointer; }
+  button.submit:disabled { opacity:.6; }
+  .err { color:var(--err); font-size:14px; margin-top:12px; }
+  .note { color:var(--muted); font-size:12px; text-align:center; margin-top:10px; line-height:1.5; }
+  .hp { position:absolute; left:-9999px; }
+
+  .done { text-align:center; padding:26px 18px; }
+  .done .tick { width:68px; height:68px; border-radius:50%; background:#dcfce7; color:var(--ok); font-size:36px; line-height:68px; margin:0 auto 14px; }
+  .done h2 { margin:0 0 8px; font-size:22px; }
+  .done p { margin:6px 0; color:#374151; line-height:1.5; }
+  .oid { display:inline-block; margin:12px 0 4px; padding:8px 14px; border:1px dashed var(--accent); border-radius:10px; font-weight:700; letter-spacing:.04em; }
+  .ig { display:block; width:100%; margin-top:18px; padding:15px; border-radius:14px; font-size:16px; font-weight:800; color:#fff; text-decoration:none; text-align:center; cursor:pointer; background:linear-gradient(45deg,#f09433,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888); box-shadow:0 6px 18px rgba(220,39,67,.35); animation:heartbeat 1.4s ease-in-out infinite; }
+  @keyframes heartbeat { 0%,100% { transform:scale(1); } 14% { transform:scale(1.06); } 28% { transform:scale(1); } 42% { transform:scale(1.06); } 70% { transform:scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .ig { animation:none; } }
+  .wa { display:inline-block; margin-top:14px; padding:13px 18px; border-radius:12px; background:#16a34a; color:#fff; text-decoration:none; font-weight:700; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand" id="brand"></div>
+
+  <div class="card flush" id="product">
+    <div class="gallery" id="gallery" hidden>
+      <div class="slides" id="slides"></div>
+      <div class="dots" id="dots"></div>
+      <div class="badge" id="badge" hidden></div>
+    </div>
+    <div class="pinfo">
+      <h1 id="pname"></h1>
+      <p id="ptag"></p>
+      <div class="prices">
+        <span class="now" id="pnow"></span>
+        <span class="mrp" id="pmrp"></span>
+        <span class="off" id="poff"></span>
+      </div>
+      <div class="timer" id="timer" hidden>
+        <span>⚡ Sale ends in</span>
+        <span class="clock"><span id="td">0d</span><span id="th">00</span><span id="tm">00</span><span id="ts">00</span></span>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </div>
+
+  <form id="f" class="card" novalidate>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <h3>Contact details</h3>
+
+    <div class="field" data-f="name">
+      <label for="name">Full name</label>
+      <input id="name" name="name" autocomplete="name" required>
+      <div class="hint"></div>
+    </div>
+
+    <div class="field" data-f="phone">
+      <label for="phone">Mobile number</label>
+      <div class="phone"><b>+91</b><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10-digit mobile number" required></div>
+      <div class="hint"></div>
+    </div>
+
+    <div class="field" data-f="whatsapp">
+      <label for="whatsapp">WhatsApp number <small>(only if different)</small></label>
+      <div class="phone"><b>+91</b><input id="whatsapp" name="whatsapp" type="tel" inputmode="numeric" maxlength="10" placeholder="optional"></div>
+      <div class="hint"></div>
+    </div>
+  </form>
+
+  <form id="f2" class="card" novalidate>
+    <h3>Delivery address</h3>
+
+    <div class="field" data-f="house">
+      <label for="house">House no. / Building name</label>
+      <input id="house" name="house" autocomplete="address-line1" required>
+      <div class="hint"></div>
+    </div>
+
+    <div class="field" data-f="area">
+      <label for="area">Road name / Area / Colony</label>
+      <input id="area" name="area" autocomplete="address-line2" list="areas" required>
+      <datalist id="areas"></datalist>
+      <div class="hint"></div>
+    </div>
+
+    <div class="field" data-f="pincode">
+      <label for="pincode">Pincode</label>
+      <input id="pincode" name="pincode" inputmode="numeric" autocomplete="postal-code" maxlength="6" placeholder="6 digits" required>
+      <div class="hint"></div>
+    </div>
+
+    <div class="row">
+      <div class="field" data-f="city">
+        <label for="city">City</label>
+        <input id="city" name="city" autocomplete="address-level2" required>
+        <div class="hint"></div>
+      </div>
+      <div class="field" data-f="state">
+        <label for="state">State</label>
+        <select id="state" name="state" autocomplete="address-level1" required><option value="">Select</option></select>
+        <div class="hint"></div>
+      </div>
+    </div>
+
+    <div class="field" data-f="landmark">
+      <label for="landmark">Nearby famous place / landmark <small>(optional)</small></label>
+      <input id="landmark" name="landmark">
+      <div class="hint"></div>
+    </div>
+  </form>
+
+  <form id="f3" class="card" novalidate>
+    <h3>Payment</h3>
+    <div class="pay" id="pay">
+      <label><input type="radio" name="payment" value="COD" checked>Cash on Delivery<span>Pay when it arrives</span></label>
+      <label id="upiopt" hidden><input type="radio" name="payment" value="UPI">UPI<span id="upip"></span></label>
+    </div>
+
+    <label>Quantity</label>
+    <div class="qty">
+      <button type="button" id="minus" aria-label="Decrease">−</button>
+      <output id="qty">1</output>
+      <button type="button" id="plus" aria-label="Increase">+</button>
+    </div>
+
+    <div class="total">
+      <div><span>MRP</span><span id="tmrp"></span></div>
+      <div><span>Discount</span><span class="save" id="tdisc"></span></div>
+      <div><span>Delivery</span><span class="save">FREE</span></div>
+      <div class="big"><span>Total</span><b id="total"></b></div>
+    </div>
+
+    <button class="submit" id="btn" type="button">Place order</button>
+    <div class="err" id="err" role="alert"></div>
+    <p class="note">We'll confirm your order on WhatsApp before shipping.<br>Your details are used only to deliver this order.</p>
+  </form>
+
+  <div class="card done" id="done" hidden>
+    <div class="tick">✓</div>
+    <h2 id="dhi"></h2>
+    <p id="dmsg"></p>
+    <div class="oid" id="oid"></div>
+    <p class="note" id="dnext"></p>
+    <a class="ig" id="ig" target="_top" rel="noopener" href="#">Copy order ID &amp; open Instagram</a>
+    <p class="note" id="copied" hidden>Order ID copied. Paste it in our chat and send.</p>
+    <a class="wa" id="wa" target="_blank" rel="noopener" hidden>Message us on WhatsApp</a>
+  </div>
+
+  <p class="note" id="foot"></p>
+</div>
+
+<script>
+  const D = {"key": "charger", "brand": "heraura.in", "instagram": "heraura.in", "whatsapp": "", "maxQty": 5, "upiEnabled": false, "api": "https://script.google.com/macros/s/AKfycbxIRQu2EfKPB9t44xEFY10DcHd_WUamfi_UumMqp10kXOt3aU5jQTc2vFPeDdjy3GxCkA/exec", "product": {"name": "48W Fast Car Charger", "tagline": "2 USB + Type-C ports, 3-in-1 charging cable included", "images": ["img/charger-1.jpg", "img/charger-2.jpg", "img/charger-3.jpg", "img/charger-4.jpg"], "mrp": 449, "salePrice": 399, "saleEndsAt": "2026-12-31T23:59:59+05:30", "priceAfterSale": 449, "priceUPI": 379, "highlights": ["48W fast charging", "3 ports + 3-in-1 cable", "1-year warranty", "Free delivery", "Cash on Delivery"]}, "states": ["Andaman and Nicobar Islands", "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chandigarh", "Chhattisgarh", "Dadra and Nagar Haveli and Daman and Diu", "Delhi", "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jammu and Kashmir", "Jharkhand", "Karnataka", "Kerala", "Ladakh", "Lakshadweep", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Odisha", "Puducherry", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal"]};
+  const P = D.product;
+  const $ = id => document.getElementById(id);
+  const rs = n => '₹' + Number(n).toLocaleString('en-IN');
+  const all = sel => Array.from(document.querySelectorAll(sel));
+  let qty = 1;
+
+  // ---------- product ----------
+  $('brand').textContent = D.brand;
+  $('pname').textContent = P.name;
+  $('ptag').textContent = P.tagline || '';
+  $('foot').textContent = 'Instagram: @' + D.instagram;
+  (P.highlights || []).forEach(h => { const s = document.createElement('span'); s.textContent = h; $('chips').append(s); });
+
+  const imgs = P.images || [];
+  if (imgs.length) {
+    $('gallery').hidden = false;
+    imgs.forEach((u, i) => {
+      const im = document.createElement('img'); im.src = u; im.alt = P.name + ' photo ' + (i + 1); im.loading = i ? 'lazy' : 'eager';
+      $('slides').append(im);
+      if (imgs.length > 1) { const d = document.createElement('i'); if (!i) d.className = 'on'; $('dots').append(d); }
+    });
+    $('slides').addEventListener('scroll', () => {
+      const i = Math.round($('slides').scrollLeft / $('slides').clientWidth);
+      all('#dots i').forEach((d, j) => d.className = j === i ? 'on' : '');
+    }, { passive: true });
+  }
+
+  const saleEnd = P.saleEndsAt ? new Date(P.saleEndsAt).getTime() : 0;
+  const onSale = () => saleEnd && Date.now() < saleEnd;
+  function unit() { return (payment() === 'UPI' && D.upiEnabled) ? P.priceUPI : (onSale() ? P.salePrice : P.priceAfterSale); }
+  function payment() { const r = document.querySelector('input[name=payment]:checked'); return r ? r.value : 'COD'; }
+
+  function renderPrice() {
+    const u = unit();
+    $('pnow').textContent = rs(u);
+    const showMrp = P.mrp && P.mrp > u;
+    $('pmrp').textContent = showMrp ? rs(P.mrp) : '';
+    const pct = showMrp ? Math.round((1 - u / P.mrp) * 100) : 0;
+    $('poff').textContent = pct ? pct + '% off' : '';
+    $('badge').textContent = pct ? pct + '% OFF' : '';
+    $('badge').hidden = !pct;
+    $('qty').textContent = qty;
+    $('tmrp').textContent = rs((showMrp ? P.mrp : u) * qty);
+    $('tdisc').textContent = showMrp ? '− ' + rs((P.mrp - u) * qty) : rs(0);
+    $('total').textContent = rs(u * qty);
+  }
+
+  function tick() {
+    const left = saleEnd - Date.now();
+    if (!saleEnd || left <= 0) { $('timer').hidden = true; renderPrice(); return false; }
+    $('timer').hidden = false;
+    const s = Math.floor(left / 1000), pad = n => String(n).padStart(2, '0');
+    $('td').textContent = Math.floor(s / 86400) + 'd';
+    $('td').hidden = s < 86400;
+    $('th').textContent = pad(Math.floor(s % 86400 / 3600));
+    $('tm').textContent = pad(Math.floor(s % 3600 / 60));
+    $('ts').textContent = pad(s % 60);
+    return true;
+  }
+  if (tick()) { const t = setInterval(() => { if (!tick()) clearInterval(t); }, 1000); }
+
+  if (D.upiEnabled) { $('upiopt').hidden = false; $('upip').textContent = rs(P.priceUPI) + ' each'; }
+  $('minus').onclick = () => { qty = Math.max(1, qty - 1); renderPrice(); };
+  $('plus').onclick = () => { qty = Math.min(D.maxQty, qty + 1); renderPrice(); };
+  all('input[name=payment]').forEach(r => r.onchange = renderPrice);
+  renderPrice();
+
+  // ---------- states ----------
+  D.states.forEach(s => { const o = document.createElement('option'); o.value = o.textContent = s; $('state').append(o); });
+
+  // ---------- validation ----------
+  const num = v => v.replace(/\D/g, '');
+  const mobileOk = p => /^[6-9]\d{9}$/.test(p) && !/^(\d)\1{9}$/.test(p) && p !== '9876543210';
+  const rules = {
+    name: v => v.trim().length < 3 || !/[a-zA-Z\u0900-\u097F]/.test(v) ? 'Enter your full name' : '',
+    phone: v => !v ? 'Enter your mobile number' : v.length < 10 ? (10 - v.length) + ' more digit' + (10 - v.length > 1 ? 's' : '') + ' needed'
+      : !/^[6-9]/.test(v) ? 'Indian mobile numbers start with 6, 7, 8 or 9' : !mobileOk(v) ? 'Please enter a real mobile number' : '',
+    whatsapp: v => !v ? '' : v.length < 10 ? (10 - v.length) + ' more digit' + (10 - v.length > 1 ? 's' : '') + ' needed'
+      : !mobileOk(v) ? 'Please enter a valid WhatsApp number' : '',
+    house: v => v.trim().length < 2 ? 'Enter house no. / building name' : '',
+    area: v => v.trim().length < 3 ? 'Enter road name / area / colony' : '',
+    pincode: v => !v ? 'Enter your pincode' : v.length < 6 ? 'Pincode has 6 digits' : !/^[1-9]\d{5}$/.test(v) ? 'Pincode cannot start with 0' : '',
+    city: v => v.trim().length < 2 ? 'Enter your city' : '',
+    state: v => !v ? 'Choose your state' : '',
+    landmark: () => '',
+  };
+  const touched = {};
+  let pinFor = '';
+
+  function show(f, msg, okMsg) {
+    const box = document.querySelector('.field[data-f="' + f + '"]');
+    box.classList.toggle('bad', !!msg && touched[f]);
+    box.classList.toggle('good', !msg && !!okMsg);
+    box.querySelector('.hint').textContent = msg && touched[f] ? msg : (okMsg || '');
+  }
+  function validate(f) {
+    const el = $(f);
+    const msg = rules[f](el.value);
+    let ok = '';
+    if (!msg && (f === 'phone' || f === 'whatsapp') && el.value) ok = '✓ +91 ' + el.value.slice(0, 5) + ' ' + el.value.slice(5);
+    if (!msg && f === 'pincode' && pinFor === el.value && $('city').dataset.auto) ok = '✓ ' + $('city').value + ', ' + $('state').value;
+    show(f, msg, ok);
+    return !msg;
+  }
+
+  ['phone', 'whatsapp', 'pincode'].forEach(f => $(f).addEventListener('input', e => {
+    const v = num(e.target.value).replace(/^91(?=\d{10})/, '').replace(/^0(?=\d{10})/, '');
+    e.target.value = v.slice(0, f === 'pincode' ? 6 : 10);
+  }));
+  Object.keys(rules).forEach(f => {
+    $(f).addEventListener('blur', () => { touched[f] = true; validate(f); });
+    $(f).addEventListener('input', () => { if (touched[f] || $(f).value.length >= (f === 'pincode' ? 6 : f === 'phone' || f === 'whatsapp' ? 10 : 999)) { touched[f] = true; } validate(f); });
+    $(f).addEventListener('change', () => validate(f));
+  });
+
+  // pincode → city / state (a helper only: if the lookup fails, the customer types them)
+  $('pincode').addEventListener('input', () => {
+    const v = $('pincode').value;
+    if (!/^[1-9]\d{5}$/.test(v) || v === pinFor) return;
+    pinFor = v;
+    show('pincode', '', 'Checking pincode…');
+    lookupPin(v).then(r => {
+      if ($('pincode').value !== v) return;
+      if (!r) { show('pincode', '', ''); return; }
+      if (r.found === false) { show('pincode', '', 'We couldn\'t find this pincode. Please double-check it.'); document.querySelector('.field[data-f="pincode"]').classList.remove('good'); return; }
+      $('city').value = r.city; $('city').dataset.auto = '1';
+      if (D.states.indexOf(r.state) >= 0) $('state').value = r.state;
+      $('areas').innerHTML = '';
+      (r.areas || []).forEach(a => { const o = document.createElement('option'); o.value = a; $('areas').append(o); });
+      validate('pincode'); validate('city'); validate('state');
+    });
+  });
+
+  function lookupPin(pin) {
+    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 6000);
+    return fetch('https://api.postalpincode.in/pincode/' + pin, { signal: ctl.signal })
+      .then(r => r.json()).then(j => {
+        clearTimeout(t); const r = j && j[0];
+        if (!r) return null;
+        if (r.Status === 'Error' || (r.Status === 'Success' && (!r.PostOffice || !r.PostOffice.length))) return { found: false };
+        if (r.Status !== 'Success') return null;
+        const po = r.PostOffice[0];
+        const fix = { 'Andaman & Nicobar Islands': 'Andaman and Nicobar Islands', 'Jammu & Kashmir': 'Jammu and Kashmir', 'Dadra & Nagar Haveli': 'Dadra and Nagar Haveli and Daman and Diu', 'Daman & Diu': 'Dadra and Nagar Haveli and Daman and Diu', 'Pondicherry': 'Puducherry', 'Chattisgarh': 'Chhattisgarh' };
+        return { city: po.District, state: fix[po.State] || po.State, areas: Array.from(new Set(r.PostOffice.map(p => p.Name))).slice(0, 30) };
+      }).catch(() => null);
+  }
+
+  function copyText(t) {
+    let ok = false;
+    const a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0';
+    document.body.append(a); a.select(); a.setSelectionRange(0, t.length);
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    a.remove();
+    if (!ok && navigator.clipboard) { navigator.clipboard.writeText(t).catch(() => {}); }
+  }
+
+  // ---------- submit ----------
+  $('btn').addEventListener('click', () => {
+    $('err').textContent = '';
+    let first = null;
+    Object.keys(rules).forEach(f => { touched[f] = true; if (!validate(f) && !first) first = f; });
+    if (first) { $(first).focus(); $(first).scrollIntoView({ block: 'center', behavior: 'smooth' }); $('err').textContent = 'Please fix the highlighted details.'; return; }
+
+    $('btn').disabled = true; $('btn').textContent = 'Placing order…';
+    const v = f => $(f).value;
+    const onOk = r => {
+        ['product', 'f', 'f2', 'f3', 'foot'].forEach(id => $(id).hidden = true);
+        $('done').hidden = false;
+        $('dhi').textContent = 'Thank you, ' + (r.firstName || 'friend') + '! 🎉';
+        $('dmsg').textContent = 'Your order is placed. Please keep ' + rs(r.amount) + ' ready at delivery (Cash on Delivery).';
+        $('oid').textContent = 'Order ID: ' + r.orderId;
+        $('dnext').textContent = "We'll confirm your order on WhatsApp before shipping.";
+        const igText = 'Hi! My order ID is ' + r.orderId;
+        $('ig').href = 'https://ig.me/m/' + encodeURIComponent(D.instagram);
+        $('ig').onclick = () => { copyText(igText); $('copied').hidden = false; };   // link opens Instagram right away
+        if (D.whatsapp) {
+          const msg = 'Hi! My order ID is ' + r.orderId + ' (' + r.qty + ' × ' + r.productName + ', ' + rs(r.amount) + ', COD).';
+          $('wa').href = 'https://wa.me/' + encodeURIComponent(D.whatsapp) + '?text=' + encodeURIComponent(msg);
+          $('wa').hidden = false;
+        }
+        window.scrollTo(0, 0);
+      };
+    const onFail = msg => {
+      $('btn').disabled = false; $('btn').textContent = 'Place order';
+      $('err').textContent = (msg || 'Something went wrong.') + ' Please try again.';
+    };
+    fetch(D.api, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({
+        product: D.key, website: document.querySelector('input[name=website]').value,
+        name: v('name'), phone: v('phone'), whatsapp: v('whatsapp'),
+        house: v('house'), area: v('area'), landmark: v('landmark'),
+        city: v('city'), state: v('state'), pincode: v('pincode'),
+        payment: payment(), qty: qty,
+      }) })
+      .then(r => r.json())
+      .then(r => { if (r && r.orderId && !r.error) onOk(r); else onFail(r && r.error ? r.error.replace(/^Error:\s*/, '') : ''); })
+      .catch(() => onFail('Network problem.'));
+  });
+</script>
+</body>
+</html>
